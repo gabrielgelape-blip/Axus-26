@@ -5,33 +5,6 @@ import Image from "next/image";
 import { backofficeBrand, backofficeHero } from "@/lib/backoffice";
 import { track, whatsappHref } from "@/lib/analytics";
 
-function BlueprintOverlay() {
-  const stroke = {
-    stroke: "#00B8D8",
-    strokeWidth: 1.25,
-    strokeLinecap: "round" as const,
-    strokeLinejoin: "round" as const,
-    vectorEffect: "non-scaling-stroke" as const,
-  };
-
-  return (
-    <div
-      className="pointer-events-none absolute inset-0 z-[1] hidden scale-110 md:block"
-      style={{
-        maskImage: "radial-gradient(ellipse 28% 42% at 50% 46%, transparent 40%, #000 78%)",
-        WebkitMaskImage: "radial-gradient(ellipse 28% 42% at 50% 46%, transparent 40%, #000 78%)",
-      }}
-    >
-      <svg className="absolute inset-0 h-full w-full" viewBox="0 0 1600 900" fill="none" aria-hidden>
-        <polyline {...stroke} points="120,40 220,120 340,190 470,250 560,300" opacity="0.35" />
-        <polyline {...stroke} points="1500,70 1380,150 1240,230 1100,300 1020,340" opacity="0.35" />
-        <line {...stroke} x1="560" y1="300" x2="640" y2="360" opacity="0.25" strokeDasharray="5 7" />
-        <line {...stroke} x1="1020" y1="340" x2="940" y2="390" opacity="0.25" strokeDasharray="5 7" />
-      </svg>
-    </div>
-  );
-}
-
 export default function BackofficeHero() {
   const reduce = useReducedMotion();
 
@@ -49,7 +22,6 @@ export default function BackofficeHero() {
         />
       </div>
       <div className="absolute inset-0 bg-gradient-to-b from-navy-dark/55 via-navy/62 to-navy-dark/92" />
-      <BlueprintOverlay />
 
       <div className="relative z-10 mx-auto flex w-full max-w-container flex-col items-center px-6 pb-28 pt-32 text-center md:px-8 md:pb-32 md:pt-36">
         <motion.div

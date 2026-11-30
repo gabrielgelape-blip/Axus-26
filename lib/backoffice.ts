@@ -39,8 +39,9 @@ export const backofficeHero = {
   proof:
     "A estrutura de uma grande construtora, operando sob demanda para a sua empresa.",
   seals: ["Sem custo fixo", "100% remoto", "BH e RMBH"],
-  image: "/obras/telhado-condominio/02.webp",
-  imageAlt: "Vista ampla de cobertura executada em condomínio de Belo Horizonte",
+  image: "/obras/DSC_4400.jpg",
+  imageAlt:
+    "Dois profissionais de costas no canteiro, um apontando a cidade, com plantas abertas na bancada",
   whatsappMessage:
     "Olá, quero falar com um engenheiro sobre o backoffice de obras da Axus.",
 };

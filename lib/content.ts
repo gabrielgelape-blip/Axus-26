@@ -22,9 +22,9 @@ export const hero = {
     "Obras por administração em BH — transparência total, engenheiro presente do orçamento às chaves.",
   primaryCta: "Falar no WhatsApp",
   scrollCta: "Explorar",
-  image:
-    "https://images.unsplash.com/photo-1541976590-713941681591?q=80&w=2400&auto=format&fit=crop",
-  imageAlt: "Obra de construção e reforma em andamento",
+  image: "/obras/DSC_4400.jpg",
+  imageAlt:
+    "Dois profissionais de costas no canteiro, um apontando a cidade, com plantas abertas na bancada",
 };
 
 // [VALIDAR COM GABRIEL] — vídeo de apresentação (Gabriel Gelape)
